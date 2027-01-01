@@ -69,8 +69,7 @@ A cooldown system prevents new effects from being triggered too frequently.
 Interactive-Video-Filters/
 │
 ├── main.py
-├── README.md
-└── requirements.txt
+|__ README.md
 ```
 
 ## 💻 System Requirements
